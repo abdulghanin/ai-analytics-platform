@@ -1,0 +1,59 @@
+# ─── Web Framework ─────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17
+httpx==0.28.0
+
+# ─── Database ──────────────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+psycopg2-binary==2.9.10
+
+# ─── Cache ─────────────────────────────────────────────────────
+redis[asyncio]==5.2.0
+hiredis==3.1.0
+
+# ─── Auth ──────────────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.0
+
+# ─── AI & RAG ──────────────────────────────────────────────────
+langchain==0.3.9
+langchain-community==0.3.9
+qdrant-client==1.12.1
+sentence-transformers==3.3.1
+openai
+
+
+# ─── File Processing ───────────────────────────────────────────
+pandas==2.2.3
+pdfplumber==0.11.4
+openpyxl==3.1.5
+xlrd==2.0.1
+python-docx==1.1.2
+chardet==5.2.0
+
+# ─── Data & ML ─────────────────────────────────────────────────
+# numpy pinned to <2 for langchain 0.3.x compatibility on Python < 3.12
+numpy==1.26.4
+scikit-learn==1.5.2
+scipy==1.14.1
+statsmodels==0.14.4
+
+# ─── Validation & Config ───────────────────────────────────────
+pydantic==2.10.2
+pydantic-settings==2.6.1
+email-validator==2.2.0
+python-dotenv==1.0.1
+
+# ─── Utilities ─────────────────────────────────────────────────
+aiofiles==24.1.0
+python-dateutil==2.9.0
+pytz==2024.2
+ujson==5.10.0
+tenacity==9.0.0
+
+# ─── Logging ───────────────────────────────────────────────────
+structlog==24.4.0
